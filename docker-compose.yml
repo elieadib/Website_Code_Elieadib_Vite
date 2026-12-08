@@ -1,0 +1,32 @@
+services:
+  website_code_elieadib_vite:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: website_code_elieadib_vite
+    restart: unless-stopped
+    ports:
+      - "3003:3003"
+    environment:
+      - NODE_ENV=production
+      - PORT=3003
+      - HOSTNAME=0.0.0.0
+      - SITE_PASSWORD=${SITE_PASSWORD:-ElieRocks5x}
+      - AUTH_SECRET=${AUTH_SECRET:-}
+      - API_TOKEN=${API_TOKEN:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      # Shared read-only media & music archive (same Unraid media library as Website_Code_Elieadib)
+      - /mnt/user/WD_14T/Website_Assets_elieadib/assets:/app/public/assets:ro
+      - /mnt/user/WD_14T/Website_Assets_elieadib/audio:/app/public/audio:ro
+      # Shared thumbnail caches
+      - /mnt/user/WD_14T/Website_Assets_elieadib/Photo_Thumbs:/app/public/Photo_Thumbs:rw
+      - /mnt/user/WD_14T/Website_Assets_elieadib/Video_Thumbs:/app/public/Video_Thumbs:rw
+      # Isolated appdata for Vite pilot (rotations, categories, search index, face registry)
+      - /mnt/user/appdata/Website_Code_Elieadib_Vite/config:/app/config:rw
+      - /mnt/user/appdata/Website_Code_Elieadib_Vite/data:/app/public/data:rw
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

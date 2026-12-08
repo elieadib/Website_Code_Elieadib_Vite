@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/lib/*": ["./lib/*"]
+    }
+  },
+  "include": ["server", "lib"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src",
+    "lib/*.test.ts",
+    "lib/browser-face-detector.ts",
+    "lib/color-palette.ts",
+    "lib/media-display.ts",
+    "lib/view-transition.ts"
+  ]
+}

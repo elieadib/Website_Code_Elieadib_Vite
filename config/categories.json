@@ -1,0 +1,51 @@
+[
+  {
+    "id": "kids-photos",
+    "name": "Kids Photos",
+    "slug": "kids-photos",
+    "folderName": "kids-photos",
+    "description": "Heartwarming memories, birthday celebrations, and playful everyday moments.",
+    "type": "photo",
+    "icon": "Heart",
+    "accentColor": "#ff6b6b",
+    "themeClass": "from-rose-500/10 via-pink-500/5 to-amber-500/10",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200"
+  },
+  {
+    "id": "kids-videos",
+    "name": "Kids Videos",
+    "slug": "kids-videos",
+    "folderName": "kids-videos",
+    "description": "High-definition recordings of laughter, milestones, recitals, and sports matches.",
+    "type": "video",
+    "icon": "Video",
+    "accentColor": "#f57d23",
+    "themeClass": "from-amber-500/10 via-orange-500/5 to-yellow-500/10",
+    "badgeColor": "bg-orange-50 text-orange-700 border-orange-200"
+  },
+  {
+    "id": "vacation-photos",
+    "name": "Vacation Photos",
+    "slug": "vacation-photos",
+    "folderName": "vacation-photos",
+    "description": "Breathtaking landscapes, turquoise coastlines, historical sights, and adventures abroad.",
+    "type": "mixed",
+    "icon": "Compass",
+    "accentColor": "#0ea5e9",
+    "themeClass": "from-sky-500/10 via-blue-500/10 to-cyan-500/10",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200"
+  },
+  {
+    "id": "vacation-videos",
+    "name": "Vacation Videos",
+    "slug": "vacation-videos",
+    "folderName": "vacation-videos",
+    "description": "Cinematic 4K drone footage, road trips, mountain hikes, and ocean escapes.",
+    "type": "video",
+    "icon": "Film",
+    "accentColor": "#10b981",
+    "themeClass": "from-emerald-500/10 via-teal-500/5 to-green-500/10",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200",
+    "singleLevel": true
+  }
+]

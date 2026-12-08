@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.local
+.DS_Store
+public/assets
+public/Photo_Thumbs
+public/Video_Thumbs
+public/audio
+data
