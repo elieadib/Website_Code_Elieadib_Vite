@@ -24,13 +24,28 @@ function CategoryGalleryCard({
 }) {
   const allItems = useMemo(() => getInterleavedCategoryMedia(category), [category]);
 
+  const cardTints = [
+    "from-amber-950/58 via-slate-900/62 to-rose-950/58",
+    "from-sky-950/58 via-slate-900/62 to-indigo-950/58",
+    "from-emerald-950/58 via-slate-900/62 to-teal-950/58",
+    "from-violet-950/58 via-slate-900/62 to-fuchsia-950/58",
+  ];
+  const hoverBorders = [
+    "hover:border-amber-300/85 hover:shadow-[0_24px_60px_rgba(245,158,11,0.28)]",
+    "hover:border-sky-300/85 hover:shadow-[0_24px_60px_rgba(56,189,248,0.28)]",
+    "hover:border-emerald-300/85 hover:shadow-[0_24px_60px_rgba(52,211,153,0.28)]",
+    "hover:border-violet-300/85 hover:shadow-[0_24px_60px_rgba(167,139,250,0.28)]",
+  ];
+  const captionTint = cardTints[index % cardTints.length];
+  const hoverBorder = hoverBorders[index % hoverBorders.length];
+
   return (
     <Link
       to={`/category/${category.slug}`}
-      className="group relative flex flex-col rounded-2xl overflow-hidden bg-[#0c0d11] border border-white/20 hover:border-amber-400/75 shadow-[0_24px_60px_rgba(0,0,0,0.65)] transition-[transform,border-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+      className={`group relative flex flex-col rounded-2xl overflow-hidden bg-slate-900/45 backdrop-blur-md border border-white/25 ${hoverBorder} shadow-[0_20px_50px_rgba(15,23,42,0.45)] transition-[transform,border-color,box-shadow] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400`}
     >
       {/* Large Unobstructed Live Crossfade Photographic Preview */}
-      <div className="relative w-full aspect-[4/3] lg:aspect-auto lg:h-[clamp(260px,42vh,460px)] bg-zinc-900 overflow-hidden">
+      <div className="relative w-full aspect-[4/3] lg:aspect-auto lg:h-[clamp(260px,42vh,460px)] bg-slate-900/60 overflow-hidden">
         {allItems.length > 0 ? (
           <div className="w-full h-full transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]">
             <SmoothCrossfadeImage
@@ -44,25 +59,27 @@ function CategoryGalleryCard({
             />
           </div>
         ) : (
-          <div className="w-full h-full flex flex-col items-center justify-center text-zinc-400 text-[14px] gap-1.5">
-            <FolderOpen className="w-7 h-7 opacity-50" />
+          <div className="w-full h-full flex flex-col items-center justify-center text-zinc-300 text-[14px] gap-1.5">
+            <FolderOpen className="w-7 h-7 opacity-60" />
             <span>No albums yet</span>
           </div>
         )}
       </div>
 
-      {/* High-Contrast Opaque Editorial Caption Block */}
-      <div className="p-5 sm:p-6 bg-[#0c0d11] border-t border-white/15 flex items-end justify-between gap-4">
+      {/* Luminous Colour-Tinted Translucent Caption Block */}
+      <div
+        className={`p-5 sm:p-6 bg-gradient-to-br ${captionTint} backdrop-blur-xl border-t border-white/20 flex items-end justify-between gap-4`}
+      >
         <div className="min-w-0 flex-1">
-          <p className="text-[13px] sm:text-[14px] text-zinc-200 leading-snug line-clamp-1">
+          <p className="text-[13px] sm:text-[14px] text-white/85 leading-snug line-clamp-1 drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
             {category.description}
           </p>
 
-          <h2 className="mt-1.5 font-display text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] leading-[1.15] text-white group-hover:text-amber-300 transition-colors duration-150 truncate">
+          <h2 className="mt-1.5 font-display text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] leading-[1.15] text-white group-hover:text-amber-200 transition-colors duration-150 truncate drop-shadow-[0_1px_4px_rgba(0,0,0,0.5)]">
             {category.name}
           </h2>
 
-          <p className="mt-2.5 text-[14px] text-zinc-200 tabular-nums truncate">
+          <p className="mt-2.5 text-[14px] text-white/90 tabular-nums truncate drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
             <span className="font-semibold text-white">
               {category.events.length.toLocaleString()}
             </span>{" "}
@@ -75,7 +92,7 @@ function CategoryGalleryCard({
           </p>
         </div>
 
-        <div className="w-10 h-10 rounded-full border border-white/25 bg-white/10 group-hover:bg-amber-500 group-hover:border-amber-400 group-hover:text-zinc-950 text-white flex items-center justify-center transition-[background-color,border-color,color] duration-200 shrink-0">
+        <div className="w-10 h-10 rounded-full border border-amber-300/40 bg-amber-400/20 group-hover:bg-amber-400 group-hover:border-amber-300 group-hover:text-zinc-950 text-amber-100 flex items-center justify-center transition-[background-color,border-color,color] duration-200 shrink-0 shadow-sm">
           <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" />
         </div>
       </div>
@@ -150,7 +167,7 @@ export default function HomePage() {
 
   return (
     <div className="relative min-h-dvh lg:h-dvh lg:overflow-hidden bg-[#09090b] text-[#fafaf9] flex flex-col justify-between select-none">
-      {/* Full-Bleed Living Hero Background */}
+      {/* Full-Bleed Vibrant Living Hero Background */}
       <div className="fixed inset-0 w-full h-full pointer-events-none z-0">
         {validPhotos.length > 0 ? (
           <SmoothCrossfadeImage
@@ -159,14 +176,14 @@ export default function HomePage() {
             fitMode="cover"
             heroDisplayTier={true}
             priority={true}
-            brightnessClass="brightness-[0.86]"
+            brightnessClass="brightness-[0.98] saturate-[1.14]"
             onItemChange={handleBackgroundChange}
           />
         ) : (
-          <div className="w-full h-full bg-zinc-950" />
+          <div className="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-amber-950" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#09090b]/95 via-[#09090b]/45 via-45% to-[#09090b]/30" />
-        <div className="absolute inset-0 bg-radial-vignette opacity-40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-indigo-950/20 via-50% to-amber-950/20" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(251,191,36,0.18),transparent_55%),radial-gradient(ellipse_at_bottom_left,rgba(56,189,248,0.16),transparent_55%)]" />
       </div>
 
       {/* Borderless Single-Line Top Masthead */}
@@ -206,13 +223,13 @@ export default function HomePage() {
 
       {/* Main Single-Viewport Stage: Headline + All Collections in One Row */}
       <main className="relative z-10 max-w-[1600px] mx-auto w-full px-5 sm:px-10 pb-6 sm:pb-8 pt-2 flex flex-col justify-end flex-1">
-        {/* Headline + In-Frame Attribution */}
+        {/* Headline + In-Frame Attribution with Translucent Glass Backing */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5 sm:mb-6">
-          <div className="max-w-3xl">
-            <h1 className="font-display font-semibold text-white text-[clamp(2rem,3.8vw,3.5rem)] leading-[1.04] tracking-[-0.03em] drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)]">
+          <div className="max-w-3xl rounded-2xl bg-gradient-to-r from-slate-950/55 via-indigo-950/45 to-slate-950/40 backdrop-blur-md border border-white/20 px-5 py-4 sm:px-6 sm:py-5 shadow-[0_12px_36px_rgba(0,0,0,0.28)]">
+            <h1 className="font-display font-semibold text-white text-[clamp(1.9rem,3.6vw,3.3rem)] leading-[1.06] tracking-[-0.03em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
               Capturing Joy, One Memory at a Time
             </h1>
-            <p className="mt-2 text-[15px] text-zinc-100 leading-[1.5] max-w-[54ch] drop-shadow-[0_1px_10px_rgba(0,0,0,0.75)]">
+            <p className="mt-2 text-[15px] text-white/90 leading-[1.5] max-w-[54ch] drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
               Explore curated photo albums and cinema-grade family videos across every milestone and journey.
             </p>
           </div>
@@ -220,17 +237,17 @@ export default function HomePage() {
           {featuredMeta && featuredMemoryHref && (
             <Link
               to={featuredMemoryHref}
-              className="group inline-flex items-center gap-2 text-[13px] text-zinc-100 hover:text-white transition-colors duration-150 self-start md:self-end pb-1 shrink-0 drop-shadow-[0_1px_8px_rgba(0,0,0,0.85)]"
+              className="group inline-flex items-center gap-2 text-[13px] text-white hover:text-amber-200 transition-colors duration-150 self-start md:self-end shrink-0 rounded-full bg-slate-950/50 hover:bg-slate-950/65 backdrop-blur-md border border-white/20 px-4 py-2 shadow-[0_8px_24px_rgba(0,0,0,0.25)]"
               title="Open this photograph in its album"
             >
-              <span className="text-zinc-200">In frame:</span>
-              <span className="font-medium underline decoration-white/50 underline-offset-4 group-hover:decoration-amber-400">
+              <span className="text-amber-200/90">In frame:</span>
+              <span className="font-medium underline decoration-white/50 underline-offset-4 group-hover:decoration-amber-300">
                 {featuredMeta.albumName}
                 {featuredMeta.year && !featuredMeta.albumName.includes(featuredMeta.year)
                   ? `, ${featuredMeta.year}`
                   : ""}
               </span>
-              <ArrowRight className="w-3.5 h-3.5 text-amber-400 transition-transform duration-150 group-hover:translate-x-0.5 shrink-0" />
+              <ArrowRight className="w-3.5 h-3.5 text-amber-300 transition-transform duration-150 group-hover:translate-x-0.5 shrink-0" />
             </Link>
           )}
         </div>
