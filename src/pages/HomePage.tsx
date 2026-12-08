@@ -123,7 +123,7 @@ export default function HomePage() {
             alt="Moments of Joy emblem"
             width={48}
             height={48}
-            className="w-full h-full object-contain"
+            className="w-full h-full object-contain invert brightness-110"
           />
         </div>
         <h1 className="font-display text-[24px] font-semibold tracking-[-0.02em]">

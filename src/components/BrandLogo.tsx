@@ -33,7 +33,7 @@ export default function BrandLogo({
           width={40}
           height={40}
           decoding="async"
-          className="w-full h-full object-contain"
+          className="w-full h-full object-contain invert brightness-110"
           onError={(e) => {
             const img = e.target as HTMLImageElement;
             if (!img.src.includes("Egypt_3.png")) {
