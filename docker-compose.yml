@@ -1,9 +1,11 @@
 services:
   website_code_elieadib_vite:
-    build:
-      context: .
-      dockerfile: Dockerfile
     container_name: website_code_elieadib_vite
+    image: website_code_elieadib_vite:latest
+    pull_policy: build
+    build:
+      context: /mnt/user/appdata/Website_Code_Elieadib_Vite
+      dockerfile: Dockerfile
     restart: unless-stopped
     ports:
       - "3003:3003"
@@ -15,13 +17,18 @@ services:
       - AUTH_SECRET=${AUTH_SECRET:-}
       - API_TOKEN=${API_TOKEN:-}
       - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - ASSETS_PATH=/app/public/assets
+      - AUDIO_PATH=/app/public/audio
+      - PHOTO_THUMBS_PATH=/app/public/Photo_Thumbs
+      - VIDEO_THUMBS_PATH=/app/public/Video_Thumbs
+      - LOGO_PATH=/app/public/Elie_Logo_Avatar
     volumes:
-      # Shared read-only media & music archive (same Unraid media library as Website_Code_Elieadib)
-      - /mnt/user/WD_14T/Website_Assets_elieadib/assets:/app/public/assets:ro
-      - /mnt/user/WD_14T/Website_Assets_elieadib/audio:/app/public/audio:ro
-      # Shared thumbnail caches
-      - /mnt/user/WD_14T/Website_Assets_elieadib/Photo_Thumbs:/app/public/Photo_Thumbs:rw
-      - /mnt/user/WD_14T/Website_Assets_elieadib/Video_Thumbs:/app/public/Video_Thumbs:rw
+      # Shared media, audio, logos & thumbnail caches (exact Unraid host paths)
+      - /mnt/user/WD_14T/Website_Assets_elieadib/public/assets:/app/public/assets:ro
+      - /mnt/user/WD_14T/Website_Assets_elieadib/public/audio:/app/public/audio:ro
+      - /mnt/user/WD_14T/Website_Assets_elieadib/public/Elie_Logo_Avatar:/app/public/Elie_Logo_Avatar:ro
+      - /mnt/user/WD_14T/Website_Assets_elieadib/public/Photo_Thumbs:/app/public/Photo_Thumbs:rw
+      - /mnt/user/WD_14T/Website_Assets_elieadib/public/Video_Thumbs:/app/public/Video_Thumbs:rw
       # Isolated appdata for Vite pilot (rotations, categories, search index, face registry)
       - /mnt/user/appdata/Website_Code_Elieadib_Vite/config:/app/config:rw
       - /mnt/user/appdata/Website_Code_Elieadib_Vite/data:/app/public/data:rw
@@ -30,3 +37,6 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
+    labels:
+      net.unraid.docker.icon: "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/sparkles.svg"
+      net.unraid.docker.webui: "http://[IP]:[PORT:3003]"
