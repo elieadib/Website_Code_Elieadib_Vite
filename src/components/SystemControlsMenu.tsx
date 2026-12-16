@@ -188,7 +188,7 @@ export default function SystemControlsMenu({
             role="menu"
             aria-label="Settings"
             onKeyDown={handleMenuKeyDown}
-            className="p-1.5 rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 shadow-2xl min-w-[236px] animate-in fade-in zoom-in-95"
+            className="p-1.5 rounded-2xl bg-white dark:bg-[#16161c] border border-zinc-200 dark:border-zinc-700/80 shadow-2xl min-w-[236px] animate-in fade-in zoom-in-95"
           >
             <Link
               to="/people"

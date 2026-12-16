@@ -365,7 +365,7 @@ export default function MediaSortMenu({
 
       {open && (
         <div
-          className={`absolute top-full mt-2 z-50 w-64 max-w-[calc(100vw-2rem)] rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 shadow-2xl p-1.5 animate-in fade-in zoom-in-95 ${
+          className={`absolute top-full mt-2 z-50 w-64 max-w-[calc(100vw-2rem)] rounded-2xl bg-white dark:bg-[#16161c] border border-zinc-200 dark:border-zinc-700/80 shadow-2xl p-1.5 animate-in fade-in zoom-in-95 ${
             alignRight ? "right-0" : "left-0"
           }`}
         >

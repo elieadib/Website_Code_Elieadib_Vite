@@ -130,7 +130,7 @@ export default function MusicToggle({
 
       {showPopover && (
         <div className="absolute top-full pt-2 right-0 z-50">
-          <div className="p-4 rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 text-[#111317] dark:text-[#fafaf9] shadow-2xl min-w-[264px] animate-in fade-in zoom-in-95">
+          <div className="p-4 rounded-2xl bg-white dark:bg-[#16161c] border border-zinc-200 dark:border-zinc-700/80 text-[#111317] dark:text-[#fafaf9] shadow-2xl min-w-[264px] animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-zinc-900/10 dark:border-white/10">
               <div className="flex items-center gap-2 text-[13px] font-semibold">
                 <Disc className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />
