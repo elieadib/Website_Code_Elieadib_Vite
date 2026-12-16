@@ -36,7 +36,7 @@ function CategoryGalleryCard({
     <Link
       to={`/category/${category.slug}`}
       style={palette.cardStyle}
-      className="group relative flex flex-col rounded-2xl overflow-hidden border hover:border-white/55 hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
+      className="group relative flex flex-col rounded-2xl overflow-hidden border-[5px] hover:!border-white/90 hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
     >
       {/* Large Unobstructed Live Crossfade Photographic Preview */}
       <div className="relative w-full aspect-[4/3] lg:aspect-auto lg:h-[clamp(260px,42vh,460px)] bg-zinc-900/40 overflow-hidden">

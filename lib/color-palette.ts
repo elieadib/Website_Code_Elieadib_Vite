@@ -101,8 +101,8 @@ function buildPaletteFromHues(
       transition: "background 900ms ease-out, border-color 900ms ease-out, box-shadow 900ms ease-out",
     },
     cardStyle: {
-      borderColor: `rgba(${txtR1}, ${txtG1}, ${txtB1}, 0.30)`,
-      boxShadow: `0 24px 60px -14px rgba(${capR1}, ${capG1}, ${capB1}, 0.42), 0 8px 24px rgba(0, 0, 0, 0.24)`,
+      borderColor: `rgba(${txtR1}, ${txtG1}, ${txtB1}, 0.68)`,
+      boxShadow: `0 24px 60px -14px rgba(${capR1}, ${capG1}, ${capB1}, 0.45), 0 8px 24px rgba(0, 0, 0, 0.28)`,
       transition: "transform 200ms cubic-bezier(0.22,1,0.36,1), border-color 900ms ease-out, box-shadow 900ms ease-out",
     },
     captionPanelStyle: {
