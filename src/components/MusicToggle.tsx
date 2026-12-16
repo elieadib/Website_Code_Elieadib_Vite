@@ -75,8 +75,8 @@ export default function MusicToggle({
 
   const pillClass = isAdaptive
     ? isPlaying
-      ? "bg-amber-500/12 border-amber-500/35 text-amber-800 dark:text-amber-300"
-      : "bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 border-zinc-900/12 dark:border-white/15 text-[#111317] dark:text-[#fafaf9]"
+      ? "bg-amber-500/15 border-amber-500/35 text-amber-800 dark:text-amber-300"
+      : "bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 border-zinc-900/15 dark:border-white/15 text-[#111317] dark:text-[#fafaf9]"
     : isPlaying
     ? "bg-black/45 border-amber-400/50 text-amber-200 backdrop-blur-md"
     : "bg-black/35 hover:bg-black/55 border-white/25 text-white backdrop-blur-md";
@@ -130,7 +130,7 @@ export default function MusicToggle({
 
       {showPopover && (
         <div className="absolute top-full pt-2 right-0 z-50">
-          <div className="p-4 rounded-2xl bg-white/96 dark:bg-[#121216]/96 backdrop-blur-2xl border border-zinc-900/12 dark:border-white/14 text-[#111317] dark:text-[#fafaf9] shadow-2xl min-w-[264px] animate-in fade-in zoom-in-95">
+          <div className="p-4 rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 text-[#111317] dark:text-[#fafaf9] shadow-2xl min-w-[264px] animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-zinc-900/10 dark:border-white/10">
               <div className="flex items-center gap-2 text-[13px] font-semibold">
                 <Disc className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />

@@ -71,7 +71,7 @@ export default function AlbumSortControls({
             className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[13px] font-medium border transition-[background-color,border-color,color] duration-150 cursor-pointer ${
               sortMode === "random"
                 ? "bg-amber-500/15 hover:bg-amber-500/20 text-amber-800 dark:text-amber-300 border-amber-500/35"
-                : "bg-white/90 hover:bg-white text-[#111317] border-zinc-900/12 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] dark:text-[#fafaf9] dark:border-white/14"
+                : "bg-white/90 hover:bg-white text-[#111317] border-zinc-900/15 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] dark:text-[#fafaf9] dark:border-white/15"
             }`}
             title="Shuffle album order"
           >

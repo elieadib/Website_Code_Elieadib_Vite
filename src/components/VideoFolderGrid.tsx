@@ -154,7 +154,7 @@ function VideoFolderCard({
           </p>
         </div>
 
-        <span className="mt-1 w-8 h-8 rounded-full border border-zinc-900/12 dark:border-white/15 bg-transparent group-hover:bg-amber-500 group-hover:border-amber-500 group-hover:text-zinc-950 text-[#525866] dark:text-[#a8a29e] flex items-center justify-center transition-[background-color,border-color,color] duration-150 shrink-0">
+        <span className="mt-1 w-8 h-8 rounded-full border border-zinc-900/15 dark:border-white/15 bg-transparent group-hover:bg-amber-500 group-hover:border-amber-500 group-hover:text-zinc-950 text-[#525866] dark:text-[#a8a29e] flex items-center justify-center transition-[background-color,border-color,color] duration-150 shrink-0">
           <ArrowRight className="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5" />
         </span>
       </div>

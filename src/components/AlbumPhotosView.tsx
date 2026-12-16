@@ -667,7 +667,7 @@ export default function AlbumPhotosView({
                   placeholder="Filter items..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-8 pr-7 py-2 rounded-full text-[13px] bg-white/90 dark:bg-white/[0.07] border border-zinc-900/12 dark:border-white/12 text-[#111317] dark:text-[#fafaf9] placeholder-[#525866] dark:placeholder-[#a8a29e] focus:border-amber-500 focus:ring-2 focus:ring-amber-500/25 outline-none transition-[border-color,box-shadow] duration-150"
+                  className="w-full pl-8 pr-7 py-2 rounded-full text-[13px] bg-white/90 dark:bg-white/[0.07] border border-zinc-900/15 dark:border-white/15 text-[#111317] dark:text-[#fafaf9] placeholder-[#525866] dark:placeholder-[#a8a29e] focus:border-amber-500 focus:ring-2 focus:ring-amber-500/25 outline-none transition-[border-color,box-shadow] duration-150"
                 />
                 <Search className="w-3.5 h-3.5 text-[#525866] dark:text-[#a8a29e] absolute left-3 pointer-events-none" />
                 {searchQuery && (
@@ -743,7 +743,7 @@ export default function AlbumPhotosView({
                 <button
                   type="button"
                   onClick={handleReshuffle}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/90 hover:bg-white dark:bg-white/[0.08] dark:hover:bg-white/[0.14] text-[#111317] dark:text-[#fafaf9] border border-zinc-900/12 dark:border-white/14 text-[13px] font-medium transition-[background-color,border-color] duration-150 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/90 hover:bg-white dark:bg-white/[0.08] dark:hover:bg-white/[0.14] text-[#111317] dark:text-[#fafaf9] border border-zinc-900/15 dark:border-white/15 text-[13px] font-medium transition-[background-color,border-color] duration-150 cursor-pointer"
                   title="Shuffle photo and video order"
                 >
                   <Shuffle className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
@@ -800,7 +800,7 @@ export default function AlbumPhotosView({
               <button
                 type="button"
                 onClick={() => setVisibleCount((prev) => Math.min(prev + 48, filteredItems.length))}
-                className="px-5 py-2.5 rounded-full bg-white dark:bg-[#121216] hover:bg-zinc-50 dark:hover:bg-[#1a1a20] border border-zinc-900/12 dark:border-white/14 text-[13px] font-medium text-[#111317] dark:text-[#fafaf9] transition-colors duration-150 cursor-pointer tabular-nums"
+                className="px-5 py-2.5 rounded-full bg-white dark:bg-[#121216] hover:bg-zinc-50 dark:hover:bg-[#1a1a20] border border-zinc-900/15 dark:border-white/15 text-[13px] font-medium text-[#111317] dark:text-[#fafaf9] transition-colors duration-150 cursor-pointer tabular-nums"
               >
                 Load more media ({filteredItems.length - visibleCount} remaining)
               </button>

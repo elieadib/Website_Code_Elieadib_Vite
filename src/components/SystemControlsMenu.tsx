@@ -144,7 +144,7 @@ export default function SystemControlsMenu({
   const triggerStyleClass =
     variant === "hero"
       ? "bg-black/35 hover:bg-black/55 text-white border-white/25 backdrop-blur-md"
-      : "bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] border-zinc-900/12 dark:border-white/15";
+      : "bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] border-zinc-900/15 dark:border-white/15";
 
   const itemBaseClass =
     "w-full flex items-center justify-between gap-3 px-3 py-2.5 min-h-[42px] rounded-xl text-[13px] font-medium text-[#111317] dark:text-[#fafaf9] hover:bg-zinc-900/5 dark:hover:bg-white/10 transition-colors duration-150 cursor-pointer disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400";
@@ -188,7 +188,7 @@ export default function SystemControlsMenu({
             role="menu"
             aria-label="Settings"
             onKeyDown={handleMenuKeyDown}
-            className="p-1.5 rounded-2xl bg-white/96 dark:bg-[#121216]/96 backdrop-blur-2xl border border-zinc-900/12 dark:border-white/14 shadow-2xl min-w-[236px] animate-in fade-in zoom-in-95"
+            className="p-1.5 rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 shadow-2xl min-w-[236px] animate-in fade-in zoom-in-95"
           >
             <Link
               to="/people"

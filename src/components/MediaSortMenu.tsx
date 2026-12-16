@@ -346,7 +346,7 @@ export default function MediaSortMenu({
         className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[13px] font-medium border transition-[background-color,border-color,color] duration-150 cursor-pointer ${
           activeOption
             ? "bg-amber-500/15 hover:bg-amber-500/20 text-amber-800 dark:text-amber-300 border-amber-500/35"
-            : "bg-white/90 hover:bg-white text-[#111317] border-zinc-900/12 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] dark:text-[#fafaf9] dark:border-white/14"
+            : "bg-white/90 hover:bg-white text-[#111317] border-zinc-900/15 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] dark:text-[#fafaf9] dark:border-white/15"
         }`}
         title={
           isAlbums
@@ -365,7 +365,7 @@ export default function MediaSortMenu({
 
       {open && (
         <div
-          className={`absolute top-full mt-2 z-50 w-64 max-w-[calc(100vw-2rem)] rounded-2xl bg-white/96 dark:bg-[#121216]/96 backdrop-blur-2xl border border-zinc-900/12 dark:border-white/14 shadow-2xl p-1.5 animate-in fade-in zoom-in-95 ${
+          className={`absolute top-full mt-2 z-50 w-64 max-w-[calc(100vw-2rem)] rounded-2xl bg-white/95 dark:bg-[#121216]/95 backdrop-blur-2xl border border-zinc-900/15 dark:border-white/15 shadow-2xl p-1.5 animate-in fade-in zoom-in-95 ${
             alignRight ? "right-0" : "left-0"
           }`}
         >
@@ -387,7 +387,7 @@ export default function MediaSortMenu({
                   }}
                   className={`w-full flex items-center justify-between gap-2.5 px-2.5 py-2 rounded-xl text-left transition-colors duration-150 cursor-pointer ${
                     isSelected
-                      ? "bg-amber-500/12 text-amber-800 dark:text-amber-300"
+                      ? "bg-amber-500/15 text-amber-800 dark:text-amber-300"
                       : "text-[#111317] dark:text-[#fafaf9] hover:bg-zinc-900/5 dark:hover:bg-white/10"
                   }`}
                 >

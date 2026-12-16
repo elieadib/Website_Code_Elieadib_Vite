@@ -54,7 +54,7 @@ function LoginForm() {
 
   return (
     <div
-      className={`relative z-10 w-full max-w-md p-8 sm:p-10 rounded-3xl bg-white dark:bg-[#121216] border border-zinc-900/10 dark:border-white/12 shadow-xl dark:shadow-2xl ${
+      className={`relative z-10 w-full max-w-md p-8 sm:p-10 rounded-3xl bg-white dark:bg-[#121216] border border-zinc-900/10 dark:border-white/15 shadow-xl dark:shadow-2xl ${
         shake ? "animate-wiggle" : ""
       }`}
     >
@@ -146,7 +146,7 @@ export default function LoginPage() {
     <div className="relative min-h-dvh w-full flex items-center justify-center bg-[#f6f7f8] dark:bg-[#09090b] text-[#111317] dark:text-[#fafaf9] overflow-hidden px-5 py-10 select-none">
       <Suspense
         fallback={
-          <div className="relative z-10 w-full max-w-md p-10 rounded-3xl bg-white dark:bg-[#121216] border border-zinc-900/10 dark:border-white/12 flex flex-col items-center justify-center min-h-[280px]">
+          <div className="relative z-10 w-full max-w-md p-10 rounded-3xl bg-white dark:bg-[#121216] border border-zinc-900/10 dark:border-white/15 flex flex-col items-center justify-center min-h-[280px]">
             <div className="w-8 h-8 border-2 border-amber-500 border-t-transparent rounded-full animate-spin mb-4" />
             <p className="text-[15px] text-[#525866] dark:text-[#a8a29e]">Loading...</p>
           </div>

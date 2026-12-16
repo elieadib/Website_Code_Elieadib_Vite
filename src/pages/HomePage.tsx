@@ -180,7 +180,7 @@ export default function HomePage() {
         ) : (
           <div className="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-amber-950" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/18 via-50% to-black/22" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 via-50% to-black/25" />
         <div className="absolute inset-0 bg-radial-vignette opacity-25" />
       </div>
 

@@ -359,7 +359,7 @@ export default function FolderVideosView({
                   placeholder="Filter videos..."
                   value={videoSearch}
                   onChange={(e) => setVideoSearch(e.target.value)}
-                  className="w-full pl-8 pr-7 py-2 min-h-[38px] rounded-full text-[13px] bg-white dark:bg-white/[0.06] border border-zinc-900/12 dark:border-white/15 text-[#111317] dark:text-[#fafaf9] placeholder-zinc-400 dark:placeholder-zinc-500 focus:border-amber-500 dark:focus:border-amber-400 focus:ring-2 focus:ring-amber-500/20 outline-none transition-[border-color,box-shadow] duration-150"
+                  className="w-full pl-8 pr-7 py-2 min-h-[38px] rounded-full text-[13px] bg-white dark:bg-white/[0.06] border border-zinc-900/15 dark:border-white/15 text-[#111317] dark:text-[#fafaf9] placeholder-zinc-400 dark:placeholder-zinc-500 focus:border-amber-500 dark:focus:border-amber-400 focus:ring-2 focus:ring-amber-500/20 outline-none transition-[border-color,box-shadow] duration-150"
                 />
                 <Search className="w-3.5 h-3.5 text-[#525866] dark:text-[#a8a29e] absolute left-3 pointer-events-none" />
                 {videoSearch && (
@@ -382,7 +382,7 @@ export default function FolderVideosView({
                 <button
                   type="button"
                   onClick={handleReshuffle}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] rounded-full bg-white dark:bg-white/[0.06] hover:bg-zinc-50 dark:hover:bg-white/12 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/12 dark:border-white/15 transition-[background-color,border-color] duration-150 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] rounded-full bg-white dark:bg-white/[0.06] hover:bg-zinc-50 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/15 dark:border-white/15 transition-[background-color,border-color] duration-150 cursor-pointer"
                   title="Shuffle video order"
                 >
                   <Shuffle className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />

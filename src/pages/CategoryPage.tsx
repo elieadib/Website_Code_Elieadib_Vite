@@ -417,7 +417,7 @@ function CategoryPageContent() {
   return (
     <div className="min-h-dvh bg-[#f6f7f8] dark:bg-[#09090b] text-[#111317] dark:text-[#fafaf9] flex flex-col justify-between transition-[background-color,color] duration-200">
       {/* Editorial Single-Line Sticky Header */}
-      <header className="sticky top-0 z-40 bg-[#f6f7f8]/92 dark:bg-[#09090b]/92 backdrop-blur-xl border-b border-zinc-900/10 dark:border-white/10 px-5 sm:px-10 py-3">
+      <header className="sticky top-0 z-40 bg-[#f6f7f8]/95 dark:bg-[#09090b]/95 backdrop-blur-xl border-b border-zinc-900/10 dark:border-white/10 px-5 sm:px-10 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
             <Link
@@ -473,7 +473,7 @@ function CategoryPageContent() {
           <div className="flex items-center gap-2 shrink-0">
             <Link
               to="/people"
-              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] rounded-full bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/12 dark:border-white/15 transition-[background-color,border-color] duration-150 whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] rounded-full bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/15 dark:border-white/15 transition-[background-color,border-color] duration-150 whitespace-nowrap"
               title="Identify people and auto-tag photos for name search"
             >
               <Users className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />
@@ -483,7 +483,7 @@ function CategoryPageContent() {
             <button
               type="button"
               onClick={() => openSearch(searchQuery)}
-              className="inline-flex items-center gap-2 px-3.5 py-2 min-h-[38px] rounded-full bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/12 dark:border-white/15 transition-[background-color,border-color] duration-150 cursor-pointer"
+              className="inline-flex items-center gap-2 px-3.5 py-2 min-h-[38px] rounded-full bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-[#111317] dark:text-[#fafaf9] text-[13px] font-medium border border-zinc-900/15 dark:border-white/15 transition-[background-color,border-color] duration-150 cursor-pointer"
               title="Search naturally by description, AI tags, people, or categories (Cmd+K)"
             >
               <Search className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0" />
