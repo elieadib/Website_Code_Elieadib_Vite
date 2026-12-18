@@ -144,10 +144,10 @@ function VideoItemCard({
         contentVisibility: "auto",
         containIntrinsicSize: "280px 210px",
       }}
-      className="scroll-reveal-card group flex flex-col cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-2xl"
+      className="scroll-reveal-card group flex flex-col cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-2xl"
     >
-      {/* Unobstructed 16:9 Video Frame */}
-      <div className="relative aspect-[16/9] w-full rounded-2xl bg-zinc-900 overflow-hidden ring-1 ring-inset ring-zinc-900/10 dark:ring-white/10 flex items-center justify-center">
+      {/* Unobstructed 16:9 Video Frame — Same outline & hover glow as Photo Albums */}
+      <div className="card-hover-glow relative aspect-[16/9] w-full rounded-2xl bg-zinc-900 border border-zinc-900/10 dark:border-white/10 overflow-hidden flex items-center justify-center">
         <div className="w-full h-full flex items-center justify-center overflow-hidden transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]">
           {staticThumb ? (
             <img

@@ -60,10 +60,10 @@ function VideoFolderCard({
         contentVisibility: "auto",
         containIntrinsicSize: "320px 260px",
       }}
-      className="scroll-reveal-card group relative flex flex-col cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-2xl"
+      className="scroll-reveal-card group relative flex flex-col cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-2xl"
     >
-      {/* Unobstructed 16:9 Video Frame — Zero floating corner badges */}
-      <div className="relative aspect-[16/9] w-full rounded-2xl bg-zinc-200 dark:bg-zinc-900 overflow-hidden ring-1 ring-inset ring-zinc-900/10 dark:ring-white/10">
+      {/* Unobstructed 16:9 Video Frame — Same outline & hover glow as Photo Albums */}
+      <div className="card-hover-glow relative aspect-[16/9] w-full rounded-2xl bg-zinc-900 border border-zinc-900/10 dark:border-white/10 overflow-hidden">
         {staticThumb ? (
           <img
             src={staticThumb}
